@@ -1,5 +1,7 @@
 # 🪑 FurniTrack – Furniture Management System
+CREATED BY JALAL LOVES COFFEE & LORDYJJ.
 
+LIGHTWEIGHT UI + DATA BASE ( MySQL or(SQlite))
 ## 📌 About the Project
 
 **FurniTrack** is a furniture administration and management system designed to help a furniture business manage its products, customer orders, deliveries, and inventory efficiently.
